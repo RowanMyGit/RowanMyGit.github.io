@@ -5,3 +5,21 @@
 
   All of your CSS goes in this file.
 */
+body{
+background-image: url("file:///Users/1040211/Downloads/Turkish%20background(1).svg")
+background-size: cover;  
+background-position: center; 
+background-color: #B21010;
+  height: 100vh;          
+}
+p{
+  color:white;
+}
+ul{
+display: flex;          /* Aligns items horizontally */
+list-style: none;       /* Removes default bullet points */
+padding: 0;             /* Removes default left indentation */
+margin: 0;              /* Resets default margins */
+gap: 1rem;              /* Adds clean spacing between items */
+color:white;
+}
