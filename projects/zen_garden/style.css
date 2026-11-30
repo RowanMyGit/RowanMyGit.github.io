@@ -1,25 +1,29 @@
 /*
   ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
+  Your name:Rowan Kehew
+  Your design concept (one sentence):This website's style is designed to appeal
+  to a Turk.
 
   All of your CSS goes in this file.
 */
 body{
-background-image: url("file:///Users/1040211/Downloads/Turkish%20background(1).svg")
-background-size: cover;  
-background-position: center; 
-background-color: #B21010;
-  height: 100vh;          
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    min-height: 100vh;
+    text-align:center;
+    background-image: url("../../images/LowTurkishBackground.jpeg")
 }
 p{
   color:white;
 }
 ul{
-display: flex;          /* Aligns items horizontally */
-list-style: none;       /* Removes default bullet points */
-padding: 0;             /* Removes default left indentation */
-margin: 0;              /* Resets default margins */
-gap: 1rem;              /* Adds clean spacing between items */
+display: flex;          
+list-style: none;       
+padding: 0;             
+margin: 0;              
+gap: 1rem;              
 color:white;
 }
