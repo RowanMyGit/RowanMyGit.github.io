@@ -37,6 +37,7 @@ ul  {
   padding: 1rem;
   font-size: 1rem;
   text-align: center;
+  color:white;
 }
 #skip-link {
   background: darkred;
@@ -46,87 +47,25 @@ ul  {
 
 .button {
   display: block;
-  background: orange;
+  background: darkred;
   border: 2px solid black;
   border-radius: 4px;
   color: white;
   text-align: center;
   padding: 0.5rem 0.5rem;
 }
+.button:hover {
+ background: orange; }
 
-.button:hover { background: orange; }
-
-
-
-.c4{
-display: flex;          
-list-style: none;       
-padding: 0;             
-margin: 0;              
-gap: 1rem;              
-color:black;
+#utility-nav {
+  background: white;
+  padding: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-    body 
-    { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; }
-    img 
-    { display: block; width: 100%; background: #ddd; }
-    h1 
-    { font-size: 2rem; margin-bottom: 0.5rem; }
-    p 
-    { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
-    button 
-    { padding: 0.5rem 1.5rem; border: none; border-radius: 5px; background: #333; color: #fff; cursor: pointer; }
-    .c4
-    { display: flex; gap: 1rem; }
-    .c4 
-    { text-decoration: none; color: inherit; }
-    /* Layout */
-    c1 {
-      padding: 1rem;
-    }
-    .c2 {
-      aspect-ratio: 8 / 3;
-    }
-    .c3 {
-      padding: 2rem;
-    }
-    .c4 {
-      padding: 1rem;
-    }
-    .news {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      grid-template-rows: auto auto auto auto;
-      padding: 1rem;
-    }
-    .c6 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c7 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c8 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c9 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c10 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c11 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c12 {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      grid-template-rows: auto auto;
-      padding: 0.5rem;
-    }
+#utility-nav a {
+  font-size: 1rem;
+  height: 100%;
+}
+
