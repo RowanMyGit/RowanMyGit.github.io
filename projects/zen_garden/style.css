@@ -34,7 +34,7 @@ ul  {
 }
 #disclaimer {
   background: darkred;
-  border-bottom: 1px solid black;
+  border: 1px solid black;
   padding: 1rem;
   font-size: 1rem;
   text-align: center;
@@ -104,5 +104,42 @@ ul  {
   width: 60%;
   margin: 0.5rem;
   font-size: 1rem;
+}
+#main-nav {
+  background: darkred;
+  border: 1px solid black;
+  padding: 1rem;
+  font-size: 1rem;
+  text-align: center;
+  color:white;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.menu-item > a {
+  display: block;
+  background: darkred;
+  border: 1px solid white;
+  border-radius: 3px;
+  padding: 1rem;
+  font-size: 1rem;
+  position: relative;
+}
+.menu-item > a:hover {background: orange}
+.submenu {
+  top: 100%;
+  left: 0;
+  min-width: 15rem;
+  background: darkred;
+  border: 1px solid white;
+}
+
+.submenu a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.80rem;
 }
 
