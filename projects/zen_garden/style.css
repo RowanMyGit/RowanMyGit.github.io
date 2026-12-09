@@ -79,4 +79,30 @@ ul  {
   width: auto;
   margin: 0 auto;
 }
+.hero-image {
+  width: 100%;
+  aspect-ratio: 8 / 3;     
+  object-fit: cover;
+  background: darkred;
+}
+
+.hero-text {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.hero-text h1 {
+  font-size: 2rem;
+  line-height: 1;
+}
+.hero-text p {
+  color: white;
+  line-height: 1.5;
+}
+.hero-text .button {
+  width: 60%;
+  margin: 0.5rem;
+  font-size: 1rem;
+}
 
