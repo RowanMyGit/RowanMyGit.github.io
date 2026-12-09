@@ -23,13 +23,14 @@ body {
   background-size: contain;
 }
 img { 
-  display: block; max-width: 100%;
+  display: block;
+  max-width: 100%;
  }
 a   { 
   color: green; 
 }
 ul  { 
-  list-style: star, circle, square; 
+  list-style: ☪item, 🇹🇷item; 
 }
 #disclaimer {
   background: darkred;
@@ -67,5 +68,15 @@ ul  {
 #utility-nav a {
   font-size: 1rem;
   height: 100%;
+}
+#branding {
+  background: rebeccapurple;
+  padding: 0.5rem;
+}
+#logo { display: block; }
+#logo img {
+  height: 4rem;
+  width: auto;
+  margin: 0 auto;
 }
 
