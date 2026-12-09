@@ -38,6 +38,24 @@ ul  {
   font-size: 1rem;
   text-align: center;
 }
+#skip-link {
+  background: darkred;
+  padding: 1rem;
+  border: 2px solid black;
+}
+
+.button {
+  display: block;
+  background: orange;
+  border: 2px solid black;
+  border-radius: 4px;
+  color: white;
+  text-align: center;
+  padding: 0.5rem 0.5rem;
+}
+
+.button:hover { background: orange; }
+
 
 
 .c4{
