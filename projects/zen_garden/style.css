@@ -22,11 +22,16 @@ body {
   background-position: center top;
   background-size: contain;
 }
-
-
-p{
-  color:rgb(0, 0, 0);
+img { 
+  display: block; max-width: 100%;
+ }
+a   { 
+  color: green; 
 }
+ul  { 
+  list-style: star, circle, square; 
+}
+
 .c4{
 display: flex;          
 list-style: none;       
