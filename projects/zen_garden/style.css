@@ -142,4 +142,131 @@ ul  {
   padding: 0.5rem 0.75rem;
   font-size: 0.80rem;
 }
+#news {
+  background: white;
+  padding: 1rem;
+}
+#quick-links h2 { font-size: 1.5rem; margin-bottom: 0.75rem; }
 
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.card {
+  padding: 1rem;
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.card img {
+  width: 65%;                 
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--placeholder);
+  margin-bottom: 0.75rem;
+}
+.card h3 {
+font-size:1rem;
+ line-height: 1.3; 
+margin-bottom: 0.25rem; }
+
+.card h3 a {
+ text-decoration: none; }
+
+.card h3 a:hover { 
+text-decoration: underline; }
+
+.card .date { 
+font-size: 0.8rem; 
+color: var(--ink-soft);
+ margin-bottom: 0.5rem; }
+
+.card p { 
+font-size: 0.9rem; }
+
+.more-link {
+ margin: 1rem;
+ text-align: right; }
+
+#events {
+  background: white;
+  padding: 1rem;
+  border-top: 1px dashed black;
+}
+.event-list { display: grid; gap: 0.5rem; }
+.event {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed black;
+}
+.event-date { font-weight: 600; font-size: 1rem; }
+.event h3   { font-size: 1rem; font-weight: 400; }
+
+#quick-links {
+  background: white;
+  padding: 0.5rem;
+  border-top: 2px dotted darkred;
+  border-bottom: 2px dotted darkred;
+}
+#quick-links h2 { padding: 0.5rem; }
+.quick-link-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+#quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 100%;
+  font-size: 0.85rem;
+}
+#quick-links img { width: 1.25rem; height: 1.25rem; flex: none; }
+
+#site-footer {
+  background: white;
+  display: grid;
+  grid-template-columns: 2fr 1fr;   
+  grid-template-areas:
+    "school  district"
+    "links   social"
+    "legal   legal";
+  font-size: 1rem;
+}
+
+#site-footer > * { padding: 1rem; }
+
+#school-contact   { grid-area: school;   border-right: 1px dashed darkred; 
+                  border-bottom: 1px dashed darkred; }
+#district-contact { grid-area: district; border-bottom: 1px dashed darkred; }
+#footer-nav       { grid-area: links;    border-right: 1px dashed darkred; }
+#social           { grid-area: social; }
+#legal            { grid-area: legal;    border-top: 1px dashed var(--line);
+                    font-size: 0.75rem; color:black; }
+
+#site-footer h2 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+#site-footer address { font-style: normal; }
+#district-contact img { height: 3rem; width: auto; margin-bottom: 0.5rem; }
+#footer-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+#social img { width: 2rem; height: 2rem; }
+#legal p + p { margin-top: 0.5rem; }
+
+
+@media (max-width: 700px) {
+  #utility-nav ul { flex-wrap: wrap; }
+  #utility-nav li { flex: 1 1 45%; }
+  .hero-text { padding: 1rem; }
+  .hero-text .button { width: 100%; }
+  .card-list { grid-template-columns: 1fr; }
+  .card { border-right: 0; border-bottom: 1px dashed darkred; }
+  .event { grid-template-columns: 1fr; gap: 0; }
+  .quick-link-list { grid-template-columns: 1fr 1fr; }
+  #site-footer {
+    grid-template-columns: 1fr;
+    grid-template-areas: "school" "district" "links" "social" "legal";
+  }
+  #school-contact, #footer-nav { border-right: 0; }
+}
