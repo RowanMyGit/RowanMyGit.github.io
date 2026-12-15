@@ -1,62 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-            <meta charset="UTF-8">
-		<title>Rowan My Boat</title>
-		<script src="../validate.js"></script>
-		<style>
-                        .adaptiveimage {
-                            max-width: 100%;
-                            height: auto;
-                            display: block;
-                        }
-                        h1{
-                            font-style: italic;
-                            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-                        }
-			body{
-				background-color:lightgray;
-                font-family: Arial, Helvetica, sans-serif;
-			}
-            
-            
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Page</title>
+  <style>
 
-		</style>
-	<link rel="icon" href="images/meltedsliwa.ico" type="image/x-icon">
-	</head>
-	<body>
-            <header>
-		<h1>The better Rowan's website</h1>
-                <img src="images/coolcatedit-me.jpg"
-                alt="horror angel edited painting photo"
-                class="adaptiveimage"
-                >
-                <p>Image fabricated by Kehew</p>
-                <p>
-			Welcome to my wbsite, here I plan on showing cool
-                        things that people do in the world.(This will also
-                        include stuff I do probably)
-                </p>
-            </header>
-            <main>
-                <p>
-                    This is a website that I think is pretty cool!:
-                    <br>
-			<a href="https://the-liminality-gallery.neocities.org/gallery">Liminal space photography
-			</a>
-                </p>
-                <p>
-			This website is a gallery of liminal photos which I
-                        like!<br>
-                        This is my Schedule:<br>
-			<a href="https://rowanmygit.github.io/practice/schedule">
-                Schedule</a></p>
-                </main>
-            <footer>
-                <p>
-                    This website was made by 01010010 01101111 01110111 01100001 01101110 00100000
-                    01001011 01100101 01101000 01100101 01110111
-                </p>
-            </footer>
-        </body>
+    body { 
+      font-family: system-ui, sans-serif; 
+      max-width: 900px; 
+      margin: 0 auto;
+      background: midnightblue;
+    }
+    .image-container {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+    }
+    .image-container img {
+      width: 100%;
+      height: auto;
+      display:block;
+    }
+    .imageheader {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      margin: 0;
+    }
+    img {
+      display: block;
+      width: 100%;
+      background: #ddd; }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color:#14ebff;
+    }
+    h2 { 
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem; 
+      color:#14ebff;
+    }
+    p { 
+      color: #14ebff; 
+      line-height: 1.6; 
+      margin-bottom: 0.5rem; 
+    }
+    article { 
+      border: 1px solid #c4dfe0;
+      border-radius: 8px;
+      overflow: hidden; }
+    .Title {
+      padding: 1rem;
+    }
+    .hero {
+      aspect-ratio: 8 / 3;
+    }
+    .c3 {
+      padding: 2rem;
+    }
+    .c4 {
+      padding: 1rem;
+    }
+    .c5 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .c6 {
+      padding: 0.5rem;
+    }
+    .c7 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c8 {
+      padding: 0.5rem;
+    }
+    .c9 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c10 {
+      padding: 0.5rem;
+    }
+    .c11 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c12 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+<header class="Title">
+  <section>
+    <div class="image-container">
+      <img src="images/coolcatedit-me.jpg" alt="abstract image" class="hero">
+      <h1 class="imageheader">Rowan Kehew <br>portfolio</h1>
+    </div>
+    <p>Blah Blah Blah</p>
+  </section>
+</header>
+<main class="c4">
+  <h2>Website Examples</h2>
+  <section class="c5">
+    <article class="c6">
+      <img src="placeholder.jpg" alt="" class="c7">
+      <h2>Turkish Twist on The Arlington Tech Website</h2>
+      <p><a href="rowanmygit.github.io/projects/zen_garden">Turkish Arlington Tech link</p>
+    </article>
+    <article class="c8">
+      <img src="placeholder.jpg" alt="" class="c9">
+      <h2>Section Heading</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </article>
+    <article class="c10">
+      <img src="placeholder.jpg" alt="" class="c11">
+      <h2>Section Heading</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </article>
+  </section>
+</main>
+<footer class="c12">
+  <p>This website was made by 01010010 01101111 01110111 01100001 01101110 00100000
+    01001011 01100101 01101000 01100101 01110111
+    <p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+</footer>
+  <script>
+  (function() {
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/gh/gracehoppercenter/validate@1.0.5/validate.js";
+    s.async = false;
+    document.head.appendChild(s);
+  })();
+  </script>
+</body>
 </html>
