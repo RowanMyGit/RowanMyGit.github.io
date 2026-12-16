@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Page</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; }
+    img { display: block; width: 100%; background: #ddd; }
+    h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
+    button { padding: 0.5rem 1.5rem; border: none; border-radius: 5px; background: #333; color: #fff; cursor: pointer; }
+    nav { display: flex; gap: 1rem; }
+    nav a { text-decoration: none; color: inherit; }
+    input[type="text"] { padding: 0.4rem 0.75rem; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; width: 100%; }
+    label { display: flex; align-items: center; gap: 0.5rem; }
+    /* Layout */
+    .c1 {
+      padding: 1rem;
+    }
+    .c2 {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .c3 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c4 {
+      padding: 1rem;
+    }
+    .c5 {
+      display: grid;
+      grid-template-columns: 2fr 5fr;
+      padding: 2rem;
+    }
+    .c6 {
+      padding: 1rem;
+    }
+    .c7 {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem;
+    }
+    .c8 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c9 {
+      display: grid;
+      grid:
+        'stuf .' 5fr
+        'stuf .' 6fr
+        / 2fr 5fr;
+      padding: 2rem;
+    }
+    .c10 {
+      display: flex;
+      align-items: center;
+      grid-area: stuf;
+      padding: 1rem;
+    }
+    .c11 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c12 {
+      padding: 2rem;
+    }
+    .c13 {
+      text-align: center;
+    }
+    .c14 {
+      text-align: center;
+    }
+    .c15 {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem;
+    }
+    .c16 {
+      display: grid;
+      grid:
+        'ad' auto
+        / 1fr;
+      padding: 1rem;
+    }
+    .c17 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      padding: 1rem;
+    }
+    .c18 {
+      display: grid;
+      grid:
+        'yop yop' auto
+        '.   .' auto
+        '.   .' auto
+        '.   .' auto
+        '.   .' auto
+        / 1fr 1fr;
+      padding: 2rem;
+    }
+    .c19 {
+      grid-area: yop;
+    }
+    .c20 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c21 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c22 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c23 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c24 {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: auto auto;
+      padding: 2rem;
+    }
+    .c25 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c26 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: auto auto auto auto;
+      padding: 2rem;
+    }
+    .c27 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c28 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c29 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c30 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c31 {
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+<header class="c1">
+
+</header>
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Work</a>
+  <a href="#">Contact</a>
+</nav>
+<section class="c2">
+  <img src="placeholder.jpg" alt="" class="c3">
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+</section>
+<main class="c4">
+  <section class="c5">
+    <div class="c6">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+      <div class="c7">
+        <input type="text" placeholder="Enter text">
+        <button>Click me</button>
+      </div>
+    </div>
+    <img src="placeholder.jpg" alt="" class="c8">
+  </section>
+  <section class="c9">
+    <h2>Section Heading</h2>
+    <div class="c10">
+      <img src="placeholder.jpg" alt="" class="c11">
+      <section class="c12">
+        <h2 class="c13">Section Heading</h2>
+        <p class="c14">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+        <button>Click me</button>
+      </section>
+    </div>
+    <div class="c15">
+      <input type="text" placeholder="Enter text">
+      <button>Click me</button>
+    </div>
+  </section>
+</main>
+<div class="c16">
+
+</div>
+<main class="c17">
+  <section class="c18">
+    <h3 class="c19">Sub-heading</h3>
+    <img src="placeholder.jpg" alt="" class="c20">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c21">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c22">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c23">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+  </section>
+  <section class="c24">
+    <img src="placeholder.jpg" alt="" class="c25">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <h3>Sub-heading</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+  </section>
+  <section class="c26">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c27">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c28">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c29">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <img src="placeholder.jpg" alt="" class="c30">
+  </section>
+</main>
+<div class="c31">
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+</div>
+  <script>
+  (function() {
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/gh/gracehoppercenter/validate@1.0.5/validate.js";
+    s.async = false;
+    document.head.appendChild(s);
+  })();
+  </script>
+</body>
+</html>
